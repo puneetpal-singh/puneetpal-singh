@@ -1,8 +1,8 @@
 # Hi, I am Puneetpal Singh
 
-I build AI and computer vision systems for the physical world: industrial inspection, sensor fusion, object detection, depth estimation, and deployment-aware perception tools.
+I build computer-vision systems for physical-world applications: industrial inspection, 3D reconstruction, sensor fusion, visual odometry, and deployment-aware perception tools.
 
-[Portfolio](https://www.puneetpal.com) | [Email](mailto:puneetpal.singh@rwu.de) | [Location: Weingarten, Germany](https://www.google.com/maps/search/?api=1&query=Weingarten%2C%20Germany)
+[Portfolio](https://www.puneetpal.com) | [Email](mailto:puneetpalsingh8@outlook.com) | [Location: Weingarten, Germany](https://www.google.com/maps/search/?api=1&query=Weingarten%2C%20Germany)
 
 ## What I Work On
 
@@ -17,10 +17,10 @@ I build AI and computer vision systems for the physical world: industrial inspec
 | Project | Focus |
 | --- | --- |
 | VisionLab | Master's thesis framework for offline-capable industrial visual inspection using PatchCore, PaDiM, FastFlow, HALCON, PyTorch, OpenCV, and synthetic defect support. |
+| SFM Reconstruction | Oxford VGG Dinosaur reconstruction with bundle adjustment, dense stereo, Open3D cleanup, normals, and ICP alignment. |
 | LiDAR-Camera 3D Detection | KITTI-360 project fusing YOLOv8x-seg masks with LiDAR point clouds for 3D detection quality analysis. |
+| ROS2 Monocular Visual Odometry | ROS2 pipeline for ORB tracking, Essential Matrix pose recovery, sparse mapping, and RViz visualization. |
 | Object Detection & Depth Estimation | KITTI project estimating vehicle distance from YOLO detections using camera intrinsics and ground-plane geometry. |
-| LiDAR/Radar Fog Analysis | Multi-sensor perception study comparing camera, LiDAR, and radar behavior under fog. |
-| Neural Audio Restoration Tool | Local AI audio-enhancement workflow using DeepFilterNet, FFmpeg, FastAPI, and React. |
 
 ## Stack
 
